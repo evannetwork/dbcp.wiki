@@ -40,7 +40,7 @@ When having an ENS entry or a contract address, the DBCP description for that ca
 - a ÐAPP for end-users
 - contract address and ABI for developers to write applications / ÐAPPs on their own
 
-![DBCP information flow](https://user-images.githubusercontent.com/1394421/38669351-724dbb98-3e46-11e8-9b87-a9b1157e0e7e.png)
+![DBCP information flow](https://user-images.githubusercontent.com/1394421/40345544-e6daf10c-5d99-11e8-9c86-ecf4ecb42a21.png)
 
 ## Properties in Description
 The current DBCP protocol definition spec is at version 1 (see property `dbcpVersion`).
