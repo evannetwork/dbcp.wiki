@@ -40,7 +40,7 @@ When having an ENS entry or a contract address, the DBCP description for that ca
 - a ÐAPP for end-users
 - contract address and ABI for developers to write applications / ÐAPPs on their own
 
-![DBCP information flow](https://user-images.githubusercontent.com/1394421/40345544-e6daf10c-5d99-11e8-9c86-ecf4ecb42a21.png)
+![DBCP information flow](https://user-images.githubusercontent.com/1394421/38669351-724dbb98-3e46-11e8-9b87-a9b1157e0e7e.png)
 
 ## Properties in Description
 The current DBCP protocol definition spec is at version 1 (see property `dbcpVersion`).
@@ -102,7 +102,13 @@ The following snippet shows a shortened sample description, the full sample desc
         "contract abi..."
       ]
     },
-    "source": "Qm..."
+    "source": "Qm...",
+    "version": "1.0.0",
+    "versions": {
+      "0.7.0": "Qmf...",
+      "0.8.0": "Qmu...",
+      "0.9.0": "Qmx...",
+    },
   }
 }
 ```
@@ -116,6 +122,7 @@ Depending on the visibility of the properties, these are placed under a differen
 | author | x | string | author of the ÐAPP |
 | version | x | string | version information about the descripition itself |
 | dbcpVersion | x | number | used DBCP protocol definition version |
+| versions | | object | version history (including the version specific dbcp description hash) |
 | abis | | object | abis related to the contract or ÐApp |
 | abis.own | | object[] | if this DBCP description describes a contract, the abi of this contract |
 | abis.related | | object | abis of smart contracts related to this contract or ÐApp |
@@ -138,7 +145,6 @@ Contracts that use a ÐApp for interacting with it, need the "dapp" property, th
 | entrypoint | x | string | startup file for ÐApp |
 | files | x | string[] | included files (.css, .js, ...) |
 | type | x | string | library/dapp |
-| module | x | string | start module for embedded Angular application |
 | origin | x | string | hash reference where the ÐApp is stored in the distributed file system |
 | primaryColor | | string | color code for primary color |
 | secondaryColor | | string | color code for secondary color |
