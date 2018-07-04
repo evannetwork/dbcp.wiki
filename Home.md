@@ -51,6 +51,7 @@ The following snippet shows a shortened sample description, the full sample desc
 {
   "public": {
     "name": "Cool Task with Abis",
+    "author": "Some Company",
     "dapp": {
       "dependencies": {
         "angular-bc": "^1.0.0",
