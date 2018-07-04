@@ -2,6 +2,7 @@
 {
   "public": {
     "name": "Cool Task with Abis",
+    "author": "Some Company",
     "dapp": {
       "dependencies": {
         "angular-bc": "^1.0.0",
