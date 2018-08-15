@@ -179,7 +179,7 @@ If omitted, the default blockchain is used
 | referenceType | description | example |
 | ------------- | ----------- | ------- |
 | ens | blockchain reference is stored in an own ENS entry | default.blockchainregistry.eth |
-| url | a link to an RPC endpoint | http://localhost |
+| url | a link to an RPC endpoint | ws://localhost:8546 |
 
 
 ## Distributed File System Reference
@@ -195,4 +195,4 @@ If omitted, the default DFS is used
 | referenceType | description | example |
 | ------------- | ----------- | ------- |
 | ens | DFS reference is stored in an own ENS entry | default.dfsregistry.eth |
-| url | a link to an DFS endpoint, like a IPFS server endpoint | ws://localhost:8546 |
+| url | a link to an DFS endpoint, like a IPFS server endpoint | http://localhost:8080 |
